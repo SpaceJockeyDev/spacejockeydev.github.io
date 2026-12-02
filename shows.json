@@ -12043,5 +12043,20 @@
     "description": null,
     "website": "https://link.seated.com/7efcfb77-1215-4cb0-ab3e-2e1fd08ede09",
     "is_future_event": true
+  },
+  {
+    "index": 804,
+    "title": "Laura Jane Grace",
+    "start_date": "2026-12-13 08:00:00",
+    "formatted_date": "Dec 13, 2026",
+    "venue": {
+      "city": "Champaign",
+      "stateprovince": "IL",
+      "country": "United States",
+      "venue": "Firedoll"
+    },
+    "description": "<p>Derailed Fest!",
+    "website": "https://www.pretzlerecords.com/event-details/derailed-fest-day-5-sunday-sorry-forever-emily-the-band-paul-kotheimer-blue-clovers-laura-jane-grace",
+    "is_future_event": true
   }
 ]
