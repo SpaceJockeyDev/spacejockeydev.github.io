@@ -12058,5 +12058,50 @@
     "description": "<p>Derailed Fest!",
     "website": "https://www.pretzlerecords.com/event-details/derailed-fest-day-5-sunday-sorry-forever-emily-the-band-paul-kotheimer-blue-clovers-laura-jane-grace",
     "is_future_event": true
+  },
+  {
+    "index": 805,
+    "title": "Sincere Engineer",
+    "start_date": "2027-03-06 08:00:00",
+    "formatted_date": "Mar 06, 2027",
+    "venue": {
+      "city": "Chicago",
+      "stateprovince": "IL",
+      "country": "United States",
+      "venue": "Metro"
+    },
+    "description": "<p>Probable Claws release show with Arcadia Grey and Anfang!",
+    "website": "https://www.etix.com/ticket/p/49670026/?partner_id=100&_gl=1*smw4hb*_ga*MTc1NzgwOTU4LjE3OTcwMDk4NTY.*_ga_Z3MV4KFJMN*czE3OTcwMDk4NTYkbzEkZzAkdDE3OTcwMDk4NjAkajU2JGwwJGg3NjIxMDYxMjU.*_ga_DSG080VB8M*czE3OTcwMDk4NTYkbzEkZzAkdDE3OTcwMDk4NjAkajU2JGwwJGgxNjkzMTM0OTM3*_ga_68TT1Q537T*czE3OTcwMDk4NTYkbzEkZzAkdDE3OTcwMDk4NjAkajU2JGwwJGgxNjg5NDA3MTUy*_ga_MCR6RT8ZB7*czE3OTcwMDk4NTYkbzEkZzAkdDE3OTcwMDk4NjAkajU2JGwwJGgw",
+    "is_future_event": true
+  },
+  {
+    "index": 806,
+    "title": "Sincere Engineer",
+    "start_date": "2027-05-01 08:00:00",
+    "formatted_date": "May 01, 2027",
+    "venue": {
+      "city": "St. Johns",
+      "stateprovince": "NL",
+      "country": "Canada",
+      "venue": "The Ship Pub"
+    },
+    "description": "<p>With Dan Trouble and Chris Hibbs!",
+    "website": "https://www.showpass.com/sincere-engineer-solo-live-in-st-johns/",
+    "is_future_event": true
+  },
+  {
+    "index": 807,
+    "title": "Sincere Engineer",
+    "start_date": "2027-02-02 08:00:00",
+    "formatted_date": "Feb 02, 2027",
+    "venue": {
+      "city": "Athens",
+      "stateprovince": "Attica",
+      "country": "Greece",
+      "venue": "Bad Tooth"
+    },
+    "description": null,
+    "website": null,
+    "is_future_event": true
   }
 ]
