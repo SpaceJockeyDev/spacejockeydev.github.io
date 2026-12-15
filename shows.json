@@ -12103,5 +12103,20 @@
     "description": null,
     "website": null,
     "is_future_event": true
+  },
+  {
+    "index": 808,
+    "title": "Arms Aloft",
+    "start_date": "2027-02-27 08:00:00",
+    "formatted_date": "Feb 27, 2027",
+    "venue": {
+      "city": "Minneapolis",
+      "stateprovince": "MN",
+      "country": "United States",
+      "venue": "Cloudland Theater"
+    },
+    "description": "<p>With Miserable and Knife River!",
+    "website": "https://dice.fm/partner/tickets/event/dlkbye-arms-aloft-miserable-knife-river-27th-feb-cloudland-theater-minneapolis-tickets?dice_id=11330429&dice_channel=web&dice_tags=organic&dice_campaign=DICE&dice_feature=mio_marketing&_branch_match_id=1661487048015896787&utm_source=web&utm_campaign=DICE&utm_medium=mio_marketing&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXz8nMy9ZLyUxO1UvL1c82TTQ2STYzS0o2MbOvK0pNSy0qysxLj08qyi8vTi2ydc4oys9NBQBz%2B9kjOwAAAA%3D%3D&lng=en-US",
+    "is_future_event": true
   }
 ]
